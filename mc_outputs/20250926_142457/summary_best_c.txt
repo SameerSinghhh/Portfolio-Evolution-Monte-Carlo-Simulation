@@ -1,0 +1,16 @@
+Monte Carlo Wealth Simulation Results
+========================================
+
+Parameters:
+  γ = 1.5, r = 0.03, μ = 0.08, σ = 0.25
+  X₀ = 100.0, T = 1.0, Δt = 0.003968253968253968
+  npaths = 50000
+
+Best c* = 0.4600
+Estimated E[U(X_T)] = 1.804277
+
+Terminal wealth statistics:
+  Mean: 105.45
+  Std: 12.11
+  Median: 104.78
+  % ≤ 0: 0.00%
