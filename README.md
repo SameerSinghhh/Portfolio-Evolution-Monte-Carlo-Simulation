@@ -98,7 +98,7 @@ The simulation implements:
 - **Risk-free asset**: dB_t = rB_t dt
 - **Wealth process**: dX_t = (rX_t + (μ-r)π_t)dt + σπ_t dW_t
 - **Constant-proportion policy**: π_t = cX_t
-- **CRRA utility**: U(x) = (x^(1-γ) - 1)/(1-γ)
+- **CRRA utility**: U(x) = x^(1-γ)/(1-γ)
 
 Euler-Maruyama discretization:
 X_{k+1} = X_k[1 + (r + c(μ-r))Δt + (cσ)√Δt Z_k]
@@ -135,3 +135,13 @@ python run_simulation.py quick_test
 ```bash
 python monte_carlo_wealth.py --gamma 3.0 --sigma 0.35 --T 2.0 --npaths 100000
 ```
+
+## Contributors
+
+- Sameer Singh
+- Vasantha Eswar
+- Rong Fang
+- Karl Li
+- Xuanxuan Zhang
+- Guillermo Alvarez
+- Yuqiong Wang
